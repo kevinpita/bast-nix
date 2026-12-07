@@ -8,13 +8,13 @@
 
 buildGoModule (finalAttrs: {
   pname = "bast";
-  version = "0.12.1";
+  version = "0.12.2";
 
   src = fetchFromGitHub {
     owner = "ellipse-software";
     repo = "bast";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-6RXsA8CBpHPgPNQoJCPbhmTDjG68jq2i/6/8icWgc/A=";
+    hash = "sha256-2vRokxJxLZonUzmXnO+V/JZGQR2na56I4aimQCDcbto=";
   };
 
   modRoot = "apps/bast";
